@@ -1,6 +1,11 @@
 <h1 align="center">Привет! 👋 Меня зовут Nikita</h1>
 <h3 align="center">Я ML/Backend разработчик и студент УрФУ 🧑‍💻</h3>
 
+<p align="center">
+  Никита Сергеевич Мельников · Nikita Melnikov<br>
+  <a href="https://www.nikita-melnikov.tech/">Портфолио: проекты, опыт работы и достижения</a>
+</p>
+
 ---
 
 ## 🧠 Обо мне:
